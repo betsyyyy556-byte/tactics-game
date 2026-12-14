@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bannerfall Tactics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>⚑ Bannerfall Tactics</h1>
+    <div id="mission"></div>
+    <div id="turnbar"></div>
+  </header>
+  <main>
+    <section id="board-wrap">
+      <div id="board"></div>
+      <div id="banner" hidden></div>
+    </section>
+    <aside id="side">
+      <div id="goal"></div>
+      <div id="order"></div>
+      <div id="panel"></div>
+      <div id="actions"></div>
+      <button id="endturn">End Turn ⏎</button>
+      <div id="log"></div>
+      <div id="help">Click a unit → blue tiles move, red targets attack.
+        Keys: <b>1–4</b> select · <b>A</b> ability · <b>W</b> wait · <b>Enter</b> end turn · <b>R</b> restart</div>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
